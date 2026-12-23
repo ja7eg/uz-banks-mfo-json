@@ -1,0 +1,253 @@
+{
+  "country": "UZ",
+  "updated_at": "2026-12-24",
+  "note": "Bosh ofis SWIFT/BIC (35/35), MFO (33/35) va STIR (33/35) ma'lumotlari rasmiy/ochiq manbalar (depozit.uz, bank saytlari) asosida to'ldirilgan. Faqat APEX BANK (MFO) va Yangi Bank (MFO/STIR) tasdiqlanmagani uchun null qoldirilgan.",
+  "count": 35,
+  "banks": [
+    {
+      "name": "O‘zbekiston Respublikasi Markaziy banki",
+      "swift": "CBUZUZ22",
+      "mfo": "00014",
+      "stir": null,
+      "city": "Toshkent"
+    },
+    {
+      "name": "O‘zmilliybank (NBU)",
+      "swift": "NBFAUZ2X",
+      "mfo": "00450",
+      "stir": "200836354",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Aloqabank",
+      "swift": "JSCLUZ22",
+      "mfo": "00401",
+      "stir": "200829053",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Kapitalbank",
+      "swift": "KACHUZ22",
+      "mfo": "01088",
+      "stir": "207127843",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Ipak Yo‘li Bank",
+      "swift": "INIPUZ22",
+      "mfo": "00444",
+      "stir": "200542744",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Hamkorbank",
+      "swift": "KHKKUZ22",
+      "mfo": "00083",
+      "stir": "200242936",
+      "city": "Andijon"
+    },
+    {
+      "name": "Agrobank",
+      "swift": "PAKHUZ22",
+      "mfo": "01140",
+      "stir": "207243390",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Asakabank",
+      "swift": "ASBKUZ22",
+      "mfo": "00873",
+      "stir": "201589828",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Ipoteka-bank",
+      "swift": "UZHOUZ22",
+      "mfo": "00937",
+      "stir": "202858483",
+      "city": "Toshkent"
+    },
+    {
+      "name": "O‘zsanoatqurilishbank (SQB)",
+      "swift": "UJSIUZ22",
+      "mfo": "00440",
+      "stir": "200833707",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Xalq banki",
+      "swift": "SCPEUZ22",
+      "mfo": "01125",
+      "stir": "207215726",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Biznesni rivojlantirish banki (BRB)",
+      "swift": "GJSOUZ22",
+      "mfo": "01037",
+      "stir": "206916313",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Mikrokreditbank (MKBANK)",
+      "swift": "MICDUZ22",
+      "mfo": "00433",
+      "stir": "200547792",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Turonbank",
+      "swift": "TUROUZ22",
+      "mfo": "00446",
+      "stir": "201055108",
+      "city": "Toshkent"
+    },
+    {
+      "name": "InFinBank",
+      "swift": "INFBUZ2X",
+      "mfo": "01041",
+      "stir": "206942764",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Orient Finans Bank (OFB)",
+      "swift": "ORFBUZ22",
+      "mfo": "01071",
+      "stir": "207086151",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Asia Alliance Bank",
+      "swift": "ASACUZ22",
+      "mfo": "01095",
+      "stir": "207018693",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Trastbank",
+      "swift": "TRSAUZ22",
+      "mfo": "00491",
+      "stir": "201055090",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Davr Bank",
+      "swift": "DVRBUZ22",
+      "mfo": "00981",
+      "stir": "203709707",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Universal Bank",
+      "swift": "PJUNUZ22",
+      "mfo": "00973",
+      "stir": "203556638",
+      "city": "Qo‘qon"
+    },
+    {
+      "name": "Garant Bank",
+      "swift": "JSCSUZ22",
+      "mfo": "00439",
+      "stir": "201053901",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Octobank",
+      "swift": "RVBKUZ22",
+      "mfo": "00980",
+      "stir": "203644820",
+      "city": "Toshkent"
+    },
+    {
+      "name": "KDB Bank Uzbekistan",
+      "swift": "KODBUZ22",
+      "mfo": "00842",
+      "stir": "202167236",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Ziraat Bank Uzbekistan",
+      "swift": "TCZBUZ22",
+      "mfo": "00395",
+      "stir": "201178469",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Tenge Bank",
+      "swift": "HSBKUZ22",
+      "mfo": "01176",
+      "stir": "207297973",
+      "city": "Toshkent"
+    },
+    {
+      "name": "TBC Bank Uzbekistan",
+      "swift": "JOCBUZ22",
+      "mfo": "01180",
+      "stir": "207318613",
+      "city": "Toshkent"
+    },
+    {
+      "name": "ANOR BANK",
+      "swift": "ANOBUZ22",
+      "mfo": "01183",
+      "stir": "207324986",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Uzum Bank",
+      "swift": "UZUMUZ22",
+      "mfo": "01190",
+      "stir": "309016201",
+      "city": "Toshkent"
+    },
+    {
+      "name": "AVO Bank",
+      "swift": "UZGOUZ22",
+      "mfo": "01150",
+      "stir": "207257279",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Hayot Bank",
+      "swift": "HJSCUZ22",
+      "mfo": "01198",
+      "stir": "310331793",
+      "city": "Toshkent"
+    },
+    {
+      "name": "APEX BANK",
+      "swift": "APXBUZ22",
+      "mfo": null,
+      "stir": "310329897",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Smart Bank",
+      "swift": "JSMMUZ22",
+      "mfo": "01199",
+      "stir": "310123822",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Yangi Bank",
+      "swift": "JCYNUZ22",
+      "mfo": null,
+      "stir": null,
+      "city": "Toshkent"
+    },
+    {
+      "name": "Poytaxt Bank",
+      "swift": "JOCPUZ22",
+      "mfo": "01172",
+      "stir": "207290120",
+      "city": "Toshkent"
+    },
+    {
+      "name": "Madad Invest Bank",
+      "swift": "JSMIUZ22",
+      "mfo": "01142",
+      "stir": "207246047",
+      "city": "Farg‘ona"
+    }
+  ]
+}
